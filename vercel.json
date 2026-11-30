@@ -4,6 +4,14 @@
     { "source": "/location", "destination": "/sections/location.html" },
     { "source": "/contact", "destination": "/sections/contact.html" },
     { "source": "/cart", "destination": "/sections/cart.html" },
-    { "source": "/membership", "destination": "/sections/membership.html"}
+    { "source": "/membership", "destination": "/sections/membership.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    }
   ]
 }
